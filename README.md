@@ -3,8 +3,8 @@
 A small donation ledger: campaigns, pledges, and disbursements. You will work on a
 scenario that resembles our real work, not a puzzle.
 
-**Time budget: as stated in your invitation (60–90 minutes).** Do not over-engineer.
-We would rather see a clear decision than a complete feature.
+**Time budget: as shown on your assessment page.** It includes reading the tasks,
+setting up the project, and opening your pull request. Do not over-engineer. We would rather see a clear decision than a complete feature.
 
 ---
 
@@ -24,12 +24,12 @@ using AI. You will be assessed on whether you verified what it gave you.
 
 ## Your assessment
 
-Your assigned modules and time budget are named in your **invitation email**. Do the
-modules named there — you do not choose a track and you do not pick a level.
+Your assigned modules and time budget are shown on your assessment page. Do the
+modules listed there — you do not choose a track and you do not pick a level.
 
-Every technical assessment includes **Module A**. Use only the module files named in
-your invitation. The repository contains other task files; ignore the ones you were
-not assigned.
+Every technical assessment includes **Module A**. Use only the module files listed on
+your assessment page. The repository contains other task files; ignore the ones you
+were not assigned.
 
 ---
 
@@ -61,7 +61,7 @@ Database: SQLite by default. Set `DATABASE_URL` to use Postgres
 
 ## Submitting
 
-1. Fork this repo (or branch from `main` if you were given access).
+1. Fork this repo (or create a branch if you have write access).
 2. Commit your work with meaningful messages.
 3. Open a pull request to `main` containing:
    - the modules you were assigned,

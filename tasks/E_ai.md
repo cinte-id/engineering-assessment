@@ -1,6 +1,6 @@
 # Module E — Review what the machine wrote
 
-**Developer tracks · 20 minutes**
+**Estimated time: 20 minutes**
 
 `patches/ai_generated.patch` was produced by an AI assistant in one shot and is
 proposed for merge. It is readable and idiomatic.

@@ -1,6 +1,6 @@
 # Module C — Triage an ambiguous request
 
-**FDE, PE, Senior/Lead · 25 minutes**
+**Estimated time: 25 minutes**
 
 A client writes:
 
@@ -17,5 +17,6 @@ Write a one-page response covering:
 
 ## Deliverable
 
-The one page. There is no single correct scope — what matters is that your trade-offs
-are explicit and your questions are real ones.
+Put the one page in your PR description, or in a `TRIAGE.md` file in the repo. There is
+no single correct scope — what matters is that your trade-offs are explicit and your
+questions are real ones.

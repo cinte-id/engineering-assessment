@@ -1,6 +1,6 @@
 # Module A — Debug the failing scenario
 
-**All technical tracks · 30 minutes**
+**Estimated time: 30 minutes**
 
 Run the test suite. One test fails.
 

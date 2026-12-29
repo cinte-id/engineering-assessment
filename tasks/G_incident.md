@@ -1,6 +1,6 @@
 # Module G — Incident
 
-**DevOps, Senior/Lead · 25 minutes**
+**Estimated time: 25 minutes**
 
 The deploy is failing. `logs/deploy.log` has the output; the API is returning 500s on
 one endpoint.
@@ -13,4 +13,4 @@ Produce:
 
 ## Deliverable
 
-The three items above, in one short note.
+Put the three items in your PR description, or in an `INCIDENT.md` file in the repo.
